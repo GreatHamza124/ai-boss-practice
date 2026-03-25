@@ -39,3 +39,25 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# --- Python Backend Additions ---
+
+# Virtual Environments (Crucial: prevents uploading the 'aiboss-env' folder)
+aiboss-env/
+venv/
+env/
+ENV/
+
+# Python Cache (Speeds up execution but is junk for GitHub)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment Secrets (Double-check)
+.env
+.env.local
+.env.*.local
+
+# Database (If you use SQLite locally)
+*.sqlite3
+db.sqlite3
